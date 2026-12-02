@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated RAOCS paper."
+title: "RAOCS — Resource-Aware Optimal Client Sampling for Wireless Federated Learning"
+type: software
+authors:
+  - family-names: Dabaja
+    given-names: Ahmad
+  - family-names: El-Azouzi
+    given-names: Rachid
+repository-code: "https://github.com/AhmadDabaja/RAOCS-FLTA2026"
+preferred-citation:
+  type: article
+  title: "Joint Client Scheduling and Resource Allocation for Optimal Federated Learning over Wireless Networks"
+  authors:
+    - family-names: Dabaja
+      given-names: Ahmad
+    - family-names: El-Azouzi
+      given-names: Rachid
+  year: 2026
+  url: "https://arxiv.org/abs/2611.28782"

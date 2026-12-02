@@ -1,6 +1,6 @@
 # RAOCS — Resource-Aware Optimal Client Sampling for Wireless Federated Learning
 
-This repository provides the Python simulation code for **“Joint Client Scheduling and Resource Allocation for Optimal Federated Learning over Wireless Networks”**, by **Ahmad Dabaja and Rachid El-Azouzi**, accepted at **IEEE FLTA 2026**.
+This repository provides the Python simulation code for **“Joint Client Scheduling and Resource Allocation for Optimal Federated Learning over Wireless Networks”**, by **Ahmad Dabaja and Rachid El-Azouzi**, accepted and presented at **IEEE FLTA 2026**. The revised author-prepared manuscript is available on [arXiv (2611.28782)](https://arxiv.org/abs/2611.28782) and [HAL (hal-05875490)](https://hal.science/hal-05875490).
 
 In wireless federated learning, participating clients have unequal update importance and unequal wireless upload costs. **RAOCS** uses cached local-update norms and wireless resource-block (RB) requirements to assign variance-aware **Bernoulli client-sampling probabilities** under an expected RB budget. The repository also includes an energy-constrained extension (**REAOCS**), deterministic schedulers, conventional FL baselines, and a separate computation-time sensitivity experiment. This is a **simulation**, not a deployment stack for physical devices.
 
@@ -79,6 +79,22 @@ Run them **from the root after producing the referenced JSON files**. These scri
 
 ## Citation
 
-If you use the code, cite: **Ahmad Dabaja and Rachid El-Azouzi**, “Joint Client Scheduling and Resource Allocation for Optimal Federated Learning over Wireless Networks,” **IEEE FLTA 2026**.
+If you use this implementation, please cite the paper below. Its revised author-prepared version is available on [arXiv](https://arxiv.org/abs/2611.28782) and [HAL](https://hal.science/hal-05875490); an earlier version was presented at **IEEE FLTA 2026**. GitHub also provides a citation entry via [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@misc{dabaja2026raocs,
+  title         = {Joint Client Scheduling and Resource Allocation for Optimal Federated Learning over Wireless Networks},
+  author        = {Dabaja, Ahmad and El-Azouzi, Rachid},
+  year          = {2026},
+  eprint        = {2611.28782},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.28782}
+}
+```
 
 For implementation-specific differences from the historical conference logs (notably corrected energy accounting), see the [reproducibility notes](docs/REPRODUCING_PAPER.md#differences-between-the-historical-runs-and-the-current-code).
+
+## License
+
+The **code** in this repository is made available under the [PolyForm Noncommercial License 1.0.0](LICENSE). See `LICENSE` for the applicable terms and copyright notice. This code license does not replace the manuscript's publication or distribution terms.
