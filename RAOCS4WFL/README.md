@@ -79,10 +79,10 @@ The source declares different `energy_config` defaults conditional on the datase
 
 | Parameter | Current default | Meaning / effect |
 | --- | --- | --- |
-| `energy_budget_range_joules` | `(180.0, 220.0)` | Range for sampling each client’s expected energy budget E_k (J). This is **not** an explicit battery-charge simulator. |
-| `download_energy_range_joules` | `(18.0, 22.0)` | Range for model download energy D_k per local training event (J). |
-| `computation_energy_range_joules` | `(140.0, 180.0)` | Range for local training energy C_k per computed update (J). |
-| `upload_energy_range_joules` | `(40.0, 120.0)` | Range for selected-client update upload energy V_k (J). |
+| `energy_budget_range_joules` | `(45.0, 55.0)` | Range for sampling each client’s expected energy budget E_k (J). This is **not** an explicit battery-charge simulator. |
+| `download_energy_range_joules` | `(4.5, 5.5)` | Range for model download energy D_k per local training event (J). |
+| `computation_energy_range_joules` | `(36.0, 44.0)` | Range for local training energy C_k per computed update (J). |
+| `upload_energy_range_joules` | `(10.0, 30.0)` | Range for selected-client update upload energy V_k (J). |
 
 ## Reproduce the paper experiments
 
